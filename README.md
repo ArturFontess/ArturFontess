@@ -55,7 +55,7 @@ Pipeline de análise de telemetria de voo.
 - Segmentação de fases de voo:
   - subida
   - curva estabilizada
-  - descida em curva
+  - descida em curva planada
 - Modelos baseados em literatura clássica de aerodinâmica (Anderson, Filippone)
 - Processamento de dados experimentais
 
@@ -108,7 +108,6 @@ Pipeline de análise de sinais de motores.
 - State estimation (Kalman, Particle Filters)
 - Kinematics
 - Sensor fusion
-
 <!--
 **ArturFontess/ArturFontess** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
