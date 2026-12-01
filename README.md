@@ -17,12 +17,12 @@ Trabalho com sistemas em C/C++, computação científica, robótica e sistemas e
 
 ## Engineering Context
 
-### Harpia Aerodesign
+### Harpia Aerodesign (Integração de Projeto (atual)/Propulsão e Desempenho (2025-2026))
 - Desenvolvimento de algoritmos para análise de telemetria de motores e voo
 - Modelagem de fases de voo baseada em literatura de aerodinâmica
 - Processamento de sinais para dados experimentais
 
-### Project Neon
+### Project Neon (Time de software)
 - Pipeline de visão computacional para robótica
 - Estimação de estado em sistemas dinâmicos
 - Integração de sensores e rastreamento em tempo real
