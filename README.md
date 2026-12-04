@@ -39,7 +39,7 @@ Pipeline de visão computacional para robótica móvel.
 - C++ (C++20/23)
 - Estrutura modular em pipeline
 - Fusão de sensores
-- Filtros de Kalman para estimação de estado
+- Filtro de Kalman para estimação de estado
 
 #### Notes
 - Sistema orientado a processamento em tempo real
